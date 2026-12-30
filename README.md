@@ -3,7 +3,7 @@
 [![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Official site](https://img.shields.io/badge/official%20site-streamoverlay.kazekit.com-7c3aed.svg)](https://streamoverlay.kazekit.com)
 
-**A free stream overlay editor for OBS that runs in your browser.** Design your overlay on a live canvas, then add it to OBS with one link. Nothing to install, no sign-up.
+**A free stream overlay maker for OBS and Twitch that runs in your browser.** Design your overlay on a live canvas, then add it to OBS with one link. Nothing to install, no sign-up.
 
 **[▶ Open the studio](https://streamoverlay.kazekit.com/?studio)** · [Website](https://streamoverlay.kazekit.com) · [Join our Discord](https://discord.gg/EEHGa7Fnw) · [Request a component](https://github.com/abhayraghuwanshi/overlay-studio/issues/new/choose) · [Report a bug](https://github.com/abhayraghuwanshi/overlay-studio/issues/new?template=bug_report.yml)
 
@@ -29,6 +29,12 @@ If it's useful, a ⭐ helps other streamers find it. Built live on stream: [watc
 ![Template gallery](public/screens/templates.jpg)
 
 ▶ **[Watch the templates in action](https://www.youtube.com/watch?v=q4j-2mfvl9E&list=PLU64EFJph6SA)** (YouTube playlist)
+
+## Free templates and guides
+
+- **[Free OBS overlays and Twitch overlay templates](https://streamoverlay.kazekit.com/templates/):** [GTA 6](https://streamoverlay.kazekit.com/templates/gta-6-stream-overlay/), [Valorant](https://streamoverlay.kazekit.com/templates/valorant-stream-overlay/), [Fortnite](https://streamoverlay.kazekit.com/templates/fortnite-stream-overlay/), [Starting Soon and BRB screens](https://streamoverlay.kazekit.com/templates/starting-soon-screen/)
+- **Guides:** [Add an overlay to OBS](https://streamoverlay.kazekit.com/guides/add-overlay-to-obs/), [Twitch chat overlay](https://streamoverlay.kazekit.com/guides/twitch-chat-overlay/), [webcam overlay](https://streamoverlay.kazekit.com/guides/webcam-overlay-obs/), [Twitch alerts](https://streamoverlay.kazekit.com/guides/twitch-alerts-obs/)
+- **On a Mac?** The free app for Apple silicon Macs lets you [go live without OBS](https://streamoverlay.kazekit.com/guides/stream-from-mac-without-obs/).
 
 ## Quick start
 

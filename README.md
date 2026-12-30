@@ -33,8 +33,8 @@ If it's useful, a ⭐ helps other streamers find it. Built live on stream: [watc
 ## Free templates and guides
 
 - **[Free OBS overlays and Twitch overlay templates](https://streamoverlay.kazekit.com/templates/):** [GTA 6](https://streamoverlay.kazekit.com/templates/gta-6-stream-overlay/), [Valorant](https://streamoverlay.kazekit.com/templates/valorant-stream-overlay/), [Fortnite](https://streamoverlay.kazekit.com/templates/fortnite-stream-overlay/), [Starting Soon and BRB screens](https://streamoverlay.kazekit.com/templates/starting-soon-screen/)
-- **Guides:** [Add an overlay to OBS](https://streamoverlay.kazekit.com/guides/add-overlay-to-obs/), [Twitch chat overlay](https://streamoverlay.kazekit.com/guides/twitch-chat-overlay/), [webcam overlay](https://streamoverlay.kazekit.com/guides/webcam-overlay-obs/), [Twitch alerts](https://streamoverlay.kazekit.com/guides/twitch-alerts-obs/)
-- **On a Mac?** The free app for Apple silicon Macs lets you [go live without OBS](https://streamoverlay.kazekit.com/guides/stream-from-mac-without-obs/).
+- **Guides:** [Add an overlay to OBS](https://streamoverlay.kazekit.com/guides/add-overlay-to-obs/), [Twitch chat overlay](https://streamoverlay.kazekit.com/guides/twitch-chat-overlay/), [webcam overlay](https://streamoverlay.kazekit.com/guides/webcam-overlay-obs/), [Twitch alerts](https://streamoverlay.kazekit.com/guides/twitch-alerts-obs/), [how to stream on Twitch](https://streamoverlay.kazekit.com/guides/how-to-stream-on-twitch/)
+- **On a Mac?** The free app for Apple silicon Macs lets you [go live without OBS](https://streamoverlay.kazekit.com/guides/stream-from-mac-without-obs/). See also [recording your Mac's screen with audio](https://streamoverlay.kazekit.com/guides/screen-recorder-mac-with-audio/) and [fixing OBS desktop audio on a Mac](https://streamoverlay.kazekit.com/guides/obs-mac-desktop-audio/).
 
 ## Quick start
 

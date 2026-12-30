@@ -5,7 +5,7 @@
 
 **A free stream overlay editor for OBS that runs in your browser.** Design your overlay on a live canvas, then add it to OBS with one link. Nothing to install, no sign-up.
 
-**[▶ Open the studio](https://streamoverlay.kazekit.com/?studio)** · [Website](https://streamoverlay.kazekit.com) · [Request a component](https://github.com/abhayraghuwanshi/overlay-studio/issues/new/choose) · [Report a bug](https://github.com/abhayraghuwanshi/overlay-studio/issues/new?template=bug_report.yml)
+**[▶ Open the studio](https://streamoverlay.kazekit.com/?studio)** · [Website](https://streamoverlay.kazekit.com) · [Join our Discord](https://discord.gg/EEHGa7Fnw) · [Request a component](https://github.com/abhayraghuwanshi/overlay-studio/issues/new/choose) · [Report a bug](https://github.com/abhayraghuwanshi/overlay-studio/issues/new?template=bug_report.yml)
 
 ![The studio: toolbox on the left, a scene on the canvas, layers below](public/screens/editor.jpg)
 
